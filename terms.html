@@ -4,28 +4,27 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Alif &amp; Bit · Terms of Use · شروط الاستخدام</title>
+<meta name="description" content="Alif & Bit Terms of Use">
+<meta name="theme-color" content="#0E6B78">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<style>
-  body { margin: 0; background: #FFF4E0; color: #0B3440; font: 17px/1.6 -apple-system, system-ui, "Segoe UI", Tahoma, sans-serif; }
-  main { max-width: 760px; margin: 0 auto; padding: 24px 20px 48px; }
-  h1 { font-size: 28px; margin: 8px 0 4px; }
-  h2 { font-size: 20px; margin: 22px 0 6px; color: #0E6B78; }
-  section { background: #fff; border-radius: 18px; padding: 8px 22px 18px; margin: 18px 0; }
-  .ar { direction: rtl; text-align: right; }
-  .muted { color: #3d5a63; font-size: 15px; }
-  a { color: #6B4C9A; font-weight: 600; }
-  .brand { display:flex; align-items:center; gap:14px; margin:4px 0 10px; }
-  .brand img { width:72px; height:72px; border-radius:16px; box-shadow:0 4px 14px rgba(11,52,64,.18); }
-  .brand b { font-size:22px; }
-</style>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
+<header class="top">
+<div class="bar">
+<a class="logo" href="index.html"><img src="icon.png" alt=""><span>Alif &amp; Bit · ألف وبِت</span></a>
+<nav class="nav" aria-label="Pages"><a href="index.html"><span class="en">Home</span><span class="ar-only">الرئيسية</span></a><a href="privacy.html"><span class="en">Privacy</span><span class="ar-only">الخصوصية</span></a><a href="terms.html" aria-current=page><span class="en">Terms</span><span class="ar-only">الشروط</span></a><a href="support.html"><span class="en">Support</span><span class="ar-only">الدعم</span></a></nav>
+<div class="lang" role="group" aria-label="Language · اللغة"><button type="button" data-set="ar" aria-pressed="false">العربية</button><button type="button" data-set="en" aria-pressed="false">English</button></div>
+</div>
+<div class="title">
+<h1><span class="en">Terms of Use</span><span class="ar-only">شروط الاستخدام</span></h1>
+<p><span class="en">The rules for using Alif & Bit and Plus.</span><span class="ar-only">قواعد استخدام ألف وبِت واشتراك بلس.</span></p>
+</div>
+</header>
 <main>
-<div class="brand"><img src="icon.png" alt="Alif &amp; Bit app icon"><b>Alif &amp; Bit · ألف وبِت</b></div>
-<nav><a href="privacy.html">Privacy · الخصوصية</a> · <a href="support.html">Support · الدعم</a></nav>
-
-<section class="ar" lang="ar" dir="rtl">
+<section class="card" lang="ar" dir="rtl">
 <h1>ألف وبِت · شروط الاستخدام</h1>
 <p class="muted">آخر تحديث: ١٢ ديسمبر ٢٠٢٦</p>
 <p>باستخدامكم تطبيق «ألف وبِت» توافقون على هذه الشروط وعلى <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">اتفاقية ترخيص المستخدم النهائي القياسية من Apple</a>. وإذا اختلفت هذه الشروط عن اتفاقية Apple، فاتفاقية Apple هي المرجع.</p>
@@ -48,10 +47,9 @@
 <h2>الخصوصية</h2>
 <p>لا يجمع التطبيق أي بيانات. التفاصيل في <a href="privacy.html">سياسة الخصوصية</a>.</p>
 <h2>التواصل</h2>
-<p>[CONTACT_EMAIL]</p>
+<p><a class="mail" href="mailto:4moteb@gmail.com">4moteb@gmail.com</a></p>
 </section>
-
-<section lang="en">
+<section class="card" lang="en" dir="ltr">
 <h1>Alif &amp; Bit · Terms of Use</h1>
 <p class="muted">Last updated: December 12, 2026</p>
 <p>By using Alif &amp; Bit you agree to these terms and to <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple's standard End User License Agreement</a>. Where these terms differ from Apple's agreement, Apple's agreement applies.</p>
@@ -74,8 +72,18 @@
 <h2>Privacy</h2>
 <p>The app collects no data. See the <a href="privacy.html">Privacy Policy</a>.</p>
 <h2>Contact</h2>
-<p>[CONTACT_EMAIL]</p>
+<p><a class="mail" href="mailto:4moteb@gmail.com">4moteb@gmail.com</a></p>
 </section>
 </main>
+<footer><span>© 2026 Alif &amp; Bit</span><a href="privacy.html">Privacy · الخصوصية</a><a href="terms.html">Terms · الشروط</a><a href="support.html">Support · الدعم</a></footer>
+<script>
+(function(){var b=document.body,k="alifbit.lang",l;
+try{l=localStorage.getItem(k)}catch(e){}
+if(!l){l=(navigator.language||"").toLowerCase().indexOf("ar")===0?"ar":"en"}
+function set(x){b.dataset.lang=x;document.documentElement.lang=x;document.documentElement.dir=x==="ar"?"rtl":"ltr";
+document.querySelectorAll(".lang button").forEach(function(t){t.setAttribute("aria-pressed",t.dataset.set===x)});
+try{localStorage.setItem(k,x)}catch(e){}}
+document.querySelectorAll(".lang button").forEach(function(t){t.onclick=function(){set(t.dataset.set)}});set(l)})();
+</script>
 </body>
 </html>
